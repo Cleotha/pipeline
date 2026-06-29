@@ -1,0 +1,8 @@
+customer_id,name,email,signup_date,country
+1,Alice Johnson,alice@email.com,2023-01-15,Nigeria
+2,bob smith,BOB@EMAIL.COM,2023-02-20,USA
+3,Charlie Brown,,2023-03-10,Nigeria
+4,Diana Prince,diana@email.com,2023-04-05,UK
+2,bob smith,BOB@EMAIL.COM,2023-02-20,USA
+5,Eve Adams,eve@email.com,,Nigeria
+6,Frank Lee,frank@email.com,2023-06-12,USA
